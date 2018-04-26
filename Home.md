@@ -3,7 +3,7 @@ Welcome to the grammar-guru wiki!
 ## **what is gramamr guru?**
 gramamr guru is a web application that checks all pages of a website for grammatical and spelling mistakes by submitting the sitemap url (XML only) into the application input field. the application was built as a project for RCB (Rutgers Coding Bootcamp) as a test of knowledge and skill on HTML, CSS, JS, JQuery, and REST APIs.
 
-**## past versions**
+## **past versions**
 v1 (utilized textgears REST API, browersify extension, and cheerio)
 the first grammar guru was built and stored in this repo: https://github.com/pbafff/project-1
 the first grammar guru hosted link via git hub us here: https://pbafff.github.io/project-1/
