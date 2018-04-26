@@ -1,7 +1,7 @@
 ## **welcome** to the grammar guru wiki! 
 we only have one page now, but as we grow we will keep adding more to our wiki.
 
-## **what is gramamr guru?**
+## **what is grammar guru?**
 grammar guru is a web application that checks all pages of a website for grammatical and spelling mistakes by submitting the sitemap url (XML only) into the application input field. the application was built as a project for RCB (Rutgers Coding Bootcamp) as a test of knowledge and skill on HTML, CSS, JS, JQuery, and REST APIs.
 
 ## **past versions**
