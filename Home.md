@@ -5,6 +5,7 @@ gramamr guru is a web application that checks all pages of a website for grammat
 
 ## **past versions**
 v1 (utilized textgears REST API, browersify extension, and cheerio)
+
 the first grammar guru was built and stored in this repo: https://github.com/pbafff/project-1
 the first grammar guru hosted link via git hub us here: https://pbafff.github.io/project-1/
 
@@ -18,9 +19,13 @@ This is version 2 of the project!
 
 ## **html file explanation**
 index.html - this is the start of the applciation; the welcome screen.
+
 app.html - this is where the tool is located for the end user. you can always access this screen by clicking on the words "Grammar Guru."
+
 faq.html - this is where our most frequently asked questions about grammar guru will go.
+
 pricing.html - this is where our pricing models will be displayed for the end user. currently prices displayed are placeholders.
+
 contact.html - this is where the contact form will go for 
 
 
