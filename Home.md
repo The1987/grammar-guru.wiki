@@ -6,11 +6,13 @@ grammar guru is a web application that checks all pages of a website for grammat
 ## **past versions**
 version 1.0 (utilized textgears REST API, browersify extension, and cheerio)
 
-- the first grammar guru was built and stored in this repo: https://github.com/pbafff/project-1
-- the first grammar guru hosted link via git hub us here: https://pbafff.github.io/project-1/
+- GitHub repo: https://github.com/pbafff/project-1
+- GitHub hosted link: https://pbafff.github.io/project-1/
 
 version 2.0
 - This is version 2.0 of the project!
+- GitHub repo:
+- GitHub hosted link: https://the1987.github.io/grammar-guru/index.html
 
 ## **builders include: **
 - Chris
